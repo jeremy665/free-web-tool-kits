@@ -1,0 +1,36 @@
+{
+  "name": "seo-price-estimator",
+  "version": "1.0.0",
+  "description": "Deterministic monthly, hourly, and project SEO cost band estimator by business scope and market competition.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://priceofseo.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/seo-price-estimator"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "seo",
+    "pricing",
+    "agency",
+    "budget",
+    "estimator"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

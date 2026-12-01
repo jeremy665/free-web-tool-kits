@@ -1,0 +1,37 @@
+{
+  "name": "arch-render-aspect-calc",
+  "version": "1.0.0",
+  "description": "Architectural rendering resolution, print DPI physical size, and 35mm focal-length field-of-view calculator.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://architecturalrenderingai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/arch-render-aspect-calc"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "architecture",
+    "rendering",
+    "3d",
+    "aspect-ratio",
+    "dpi",
+    "photography"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

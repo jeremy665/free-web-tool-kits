@@ -1,0 +1,36 @@
+{
+  "name": "two-week-notice-gen",
+  "version": "1.0.0",
+  "description": "Zero-dependency two-week notice last-day calculator (handling weekends) and clean plain-text resignation letter builder.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://2weeknoticetemplate.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/two-week-notice-gen"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "resignation",
+    "two-week-notice",
+    "hr",
+    "template",
+    "career"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

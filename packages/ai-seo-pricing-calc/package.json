@@ -1,0 +1,37 @@
+{
+  "name": "ai-seo-pricing-calc",
+  "version": "1.0.0",
+  "description": "Deterministic AI SEO & GEO agency pricing lane estimator (DIY AI tools, hybrid editorial, and full managed lanes).",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://aiseopricing.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/ai-seo-pricing-calc"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "seo",
+    "aeo",
+    "geo",
+    "pricing",
+    "calculator",
+    "marketing"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

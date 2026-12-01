@@ -1,0 +1,37 @@
+{
+  "name": "ai-citation-share-calc",
+  "version": "1.0.0",
+  "description": "AI search citation share-of-voice, engine coverage, and prompt win-rate calculator for ChatGPT, Perplexity, and AI Overviews.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://aicitationtracking.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/ai-citation-share-calc"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-citations",
+    "chatgpt",
+    "perplexity",
+    "seo"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "hr-tool-roi-calc",
+  "version": "1.0.0",
+  "description": "Deterministic HR automation software ROI, payback period, and annual admin hours saved calculator.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://aitoolforhr.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/hr-tool-roi-calc"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "hr",
+    "hrtech",
+    "roi",
+    "calculator",
+    "people-ops"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

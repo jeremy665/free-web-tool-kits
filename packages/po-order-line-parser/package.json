@@ -1,0 +1,36 @@
+{
+  "name": "po-order-line-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency purchase order (PO) line-item normalizer, SKU/quantity parser, and subtotal/tax reconciliation helper.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://aiorderentry.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/po-order-line-parser"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "purchase-order",
+    "order-entry",
+    "erp",
+    "wholesale",
+    "parser"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

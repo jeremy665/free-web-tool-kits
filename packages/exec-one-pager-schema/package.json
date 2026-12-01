@@ -1,0 +1,36 @@
+{
+  "name": "exec-one-pager-schema",
+  "version": "1.0.0",
+  "description": "Executive one-pager word-budget validator, single-page fit estimator, and section completeness checker.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://onepagertemplate.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "directory": "packages/exec-one-pager-schema"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/free-web-tool-kits/issues"
+  },
+  "keywords": [
+    "one-pager",
+    "executive-summary",
+    "document",
+    "layout",
+    "template"
+  ],
+  "author": "Jeremy Adams",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
