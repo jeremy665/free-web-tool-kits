@@ -1,11 +1,14 @@
 {
   "name": "hr-tool-roi-calc",
   "version": "1.0.0",
-  "description": "Deterministic HR automation software ROI, payback period, and annual admin hours saved calculator.",
+  "description": "Zero-dependency HR software ROI, monthly payback, NPV, per-process hours saved, and low/base/high sensitivity calculator using caller-supplied inputs.",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "files": [
     "index.js",
@@ -15,7 +18,7 @@
   "homepage": "https://aitoolforhr.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "url": "git+https://github.com/jeremy665/free-web-tool-kits.git",
     "directory": "packages/hr-tool-roi-calc"
   },
   "bugs": {
@@ -25,6 +28,8 @@
     "hr",
     "hrtech",
     "roi",
+    "npv",
+    "payback",
     "calculator",
     "people-ops"
   ],

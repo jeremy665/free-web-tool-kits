@@ -1,11 +1,14 @@
 {
   "name": "po-order-line-parser",
   "version": "1.0.0",
-  "description": "Zero-dependency purchase order (PO) line-item normalizer, SKU/quantity parser, and subtotal/tax reconciliation helper.",
+  "description": "Zero-dependency purchase order (PO) line-item parser for email and PDF text with UOM normalization, pack conversion, AU/NZ GST handling, duplicate checks, reconciliation, and CSV export.",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "files": [
     "index.js",
@@ -15,7 +18,7 @@
   "homepage": "https://aiorderentry.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "url": "git+https://github.com/jeremy665/free-web-tool-kits.git",
     "directory": "packages/po-order-line-parser"
   },
   "bugs": {
@@ -26,6 +29,7 @@
     "order-entry",
     "erp",
     "wholesale",
+    "gst",
     "parser"
   ],
   "author": "Jeremy Adams",

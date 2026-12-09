@@ -1,11 +1,14 @@
 {
   "name": "ai-citation-share-calc",
   "version": "1.0.0",
-  "description": "AI search citation share-of-voice, engine coverage, and prompt win-rate calculator for ChatGPT, Perplexity, and AI Overviews.",
+  "description": "Zero-dependency AI search mention rate, citation share of voice, per-engine coverage, prompt win rate, Wilson 95% CI, and sample-size calculator.",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "files": [
     "index.js",
@@ -15,7 +18,7 @@
   "homepage": "https://aicitationtracking.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "url": "git+https://github.com/jeremy665/free-web-tool-kits.git",
     "directory": "packages/ai-citation-share-calc"
   },
   "bugs": {
@@ -25,8 +28,8 @@
     "aeo",
     "geo",
     "ai-citations",
-    "chatgpt",
-    "perplexity",
+    "share-of-voice",
+    "wilson-interval",
     "seo"
   ],
   "author": "Jeremy Adams",

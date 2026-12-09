@@ -9,8 +9,8 @@ Zero-dependency MIT JavaScript calculation, schema, and validation libraries ext
 | `two-week-notice-gen` | Zero-dependency two-week notice last-day calculator (handling weekends) and clean plain-text resignation letter builder. | https://2weeknoticetemplate.com |
 | `exec-one-pager-schema` | Executive one-pager word-budget validator, single-page fit estimator, and section completeness checker. | https://onepagertemplate.com |
 | `arch-render-aspect-calc` | Architectural rendering resolution, print DPI physical size, and 35mm focal-length field-of-view calculator. | https://architecturalrenderingai.com |
-| `po-order-line-parser` | Zero-dependency purchase order (PO) line-item normalizer, SKU/quantity parser, and subtotal/tax reconciliation helper. | https://aiorderentry.com |
-| `hr-tool-roi-calc` | Deterministic HR automation software ROI, payback period, and annual admin hours saved calculator. | https://aitoolforhr.com |
+| `po-order-line-parser` | Free-text purchase order line parser for email and PDF text with UOM normalization, pack conversion, AU/NZ GST handling, duplicate detection, reconciliation, AU date parsing, and CSV export. | https://aiorderentry.com |
+| `hr-tool-roi-calc` | Multi-year HR software ROI, monthly cash-flow payback, NPV, per-process admin hours saved, and caller-defined low/base/high sensitivity calculator with strict input validation. | https://aitoolforhr.com |
 | `yt-desc-chapters-kit` | YouTube video description character-limit checker, above-the-fold preview trimmer, and timestamp chapter validator. | https://youtubedescriptiongenerator.com |
-| `ai-citation-share-calc` | AI search citation share-of-voice, engine coverage, and prompt win-rate calculator for ChatGPT, Perplexity, and AI Overviews. | https://aicitationtracking.com |
-| `pseo-url-matrix-calc` | Programmatic SEO head-term x modifier URL matrix generator, slug deduplicator, and index-budget estimator. | https://programmaticseotool.com |
+| `ai-citation-share-calc` | AI search mention rate, domain and brand citation share of voice, per-engine coverage, prompt win rate, Wilson 95% confidence interval, and required-runs calculator. | https://aicitationtracking.com |
+| `pseo-url-matrix-calc` | Programmatic SEO head-term x modifier x location matrix builder with accent transliteration, collision dedupe, per-pattern caps, Jaccard near-duplicate flags, 50k/50MB sitemap sharding, and CSV/XML export. | https://programmaticseotool.com |

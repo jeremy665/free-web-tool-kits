@@ -1,11 +1,14 @@
 {
   "name": "pseo-url-matrix-calc",
   "version": "1.0.0",
-  "description": "Programmatic SEO head-term x modifier URL matrix generator, slug deduplicator, and index-budget estimator.",
+  "description": "Zero-dependency programmatic SEO URL matrix builder with accent transliteration, collision deduplication, per-pattern caps, Jaccard near-duplicate checks, 50k/50MB sitemap sharding, and CSV/XML export.",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "files": [
     "index.js",
@@ -15,7 +18,7 @@
   "homepage": "https://programmaticseotool.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "url": "git+https://github.com/jeremy665/free-web-tool-kits.git",
     "directory": "packages/pseo-url-matrix-calc"
   },
   "bugs": {
@@ -26,7 +29,8 @@
     "pseo",
     "seo",
     "sitemap",
-    "slugs"
+    "slugs",
+    "jaccard"
   ],
   "author": "Jeremy Adams",
   "license": "MIT",
