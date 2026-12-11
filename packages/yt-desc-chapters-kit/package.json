@@ -1,11 +1,14 @@
 {
   "name": "yt-desc-chapters-kit",
   "version": "1.0.0",
-  "description": "YouTube video description character-limit checker, above-the-fold preview trimmer, and timestamp chapter validator.",
+  "description": "Zero-dependency YouTube description linter, flexible chapter timestamp parser, official chapter-bar validator, hashtag and link extractor, word-boundary preview trimmer, and chapter formatter.",
   "type": "module",
   "main": "./index.js",
   "exports": {
     ".": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "files": [
     "index.js",
@@ -15,7 +18,7 @@
   "homepage": "https://youtubedescriptiongenerator.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jeremy665/free-web-tool-kits.git",
+    "url": "git+https://github.com/jeremy665/free-web-tool-kits.git",
     "directory": "packages/yt-desc-chapters-kit"
   },
   "bugs": {
@@ -26,6 +29,8 @@
     "chapters",
     "timestamps",
     "description",
+    "hashtags",
+    "linter",
     "creator-tools"
   ],
   "author": "Jeremy Adams",
